@@ -1,2 +1,2 @@
 * Official plugin page: https://wordpress.org/plugins/invite-anyone/
-* Catalan translation at: 
+* Catalan translation at: https://github.com/boonebgorges/invite-anyone (but expected GlotPress soon: https://wordpress.org/support/topic/catalan-translation-2?replies=4)
